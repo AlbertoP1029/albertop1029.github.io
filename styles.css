@@ -286,3 +286,6 @@ video.clip { width: 100%; background: #000; }
 .hero-left .hero-bg { background-position: center 72%; }
 .hero-left .hero-overlay-content { margin-left: 0; margin-right: auto; width: auto; max-width: 520px; padding: 0 var(--pad) 4vw; }
 @media (max-width: 768px) { .hero-left .hero-overlay-content { max-width: none; padding: 0 var(--pad) 2rem; } .hero-left .hero-quote { font-size: 1.25rem; } }
+
+.grad-fig { margin: 2.5rem 0 1rem; }
+.grad-fig img { aspect-ratio: auto; object-fit: cover; background: none; height: auto; }
