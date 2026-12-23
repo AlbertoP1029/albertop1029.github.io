@@ -28,7 +28,8 @@ Sube tu foto **con el mismo nombre de archivo** y se reemplaza sola, sin tocar e
 |---|---|---|
 | `media/foto-portada.jpg` | Inicio, portada a pantalla completa detrás de tu nombre (se oscurece automáticamente) | horizontal, 2400 × 1350 px |
 | `media/foto-perfil.jpg` | Inicio, junto a "Acerca de mí" | vertical 4:5, p. ej. 800 × 1000 px |
-| `media/foto-liderazgo.jpg` | Página de Liderazgo, portada | horizontal, 2400 × 1350 px |
+| `media/quantum.webp` | Página de Liderazgo, portada (foto del Programa Quantum) | horizontal, 2400 × 1350 px |
+| `media/kit.webp` | Página de Liderazgo, sección de experiencia internacional | vertical 3:4 |
 
 La portada del Portafolio es `media/portada-portafolio.jpg` (lámina técnica de un brazo robótico, 3000 × 900 px). Si la reemplazas, usa una imagen muy horizontal (proporción cercana a 3:1).
 En `index.html` hay un comentario para agregar un pie de foto en cursiva bajo tu foto de perfil, si quieres indicar dónde fue tomada.

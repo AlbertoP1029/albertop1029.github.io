@@ -287,5 +287,24 @@ video.clip { width: 100%; background: #000; }
 .hero-left .hero-overlay-content { margin-left: 0; margin-right: auto; width: auto; max-width: 520px; padding: 0 var(--pad) 4vw; }
 @media (max-width: 768px) { .hero-left .hero-overlay-content { max-width: none; padding: 0 var(--pad) 2rem; } .hero-left .hero-quote { font-size: 1.25rem; } }
 
-.grad-fig { margin: 2.5rem 0 1rem; }
-.grad-fig img { aspect-ratio: auto; object-fit: cover; background: none; height: auto; }
+
+/* ---------- leadership layout ---------- */
+.hero-full.hero-photo { min-height: 72vh; }
+.hero-photo::before { background: linear-gradient(to bottom, rgba(0,0,0,.45) 0, rgba(0,0,0,0) 22%); }
+.hero-photo .hero-bg { background-position: center 62%; }
+.hero-caption { max-width: var(--max); margin: .6rem auto 0; padding: 0 var(--pad); font-size: .82rem; color: var(--gray); font-style: italic; }
+.lead-page { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) 5vw; }
+.lead-intro { padding: 4vw 0 2.5vw; max-width: 760px; }
+.lead-intro h1 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); line-height: 1.15; margin-bottom: 1rem; }
+.lead-quote { font-style: italic; font-size: clamp(1.1rem, 1.8vw, 1.35rem); color: var(--gray); line-height: 1.5; }
+.lead-row { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 4rem; align-items: start; padding: 2.5vw 0; border-top: 1px solid var(--line); }
+.lead-text p { font-size: 1.02rem; line-height: 1.8; margin-bottom: 1.15rem; }
+.lead-text .resume-section-title { margin-bottom: 1rem; }
+.lead-sub { margin-top: 2rem; }
+.lead-fig { margin: 0; }
+.lead-fig img { width: 100%; height: auto; display: block; }
+.lead-fig-portrait { max-width: 400px; justify-self: end; }
+.lead-fig figcaption { font-size: .82rem; color: var(--gray); font-style: italic; margin-top: .5rem; }
+.lead-teams { padding-top: 2.5vw; border-top: 1px solid var(--line); }
+.lead-cta { margin-top: 3rem; }
+@media (max-width: 860px) { .lead-row { grid-template-columns: 1fr; gap: 1.5rem; } .lead-fig-portrait { justify-self: start; max-width: 340px; } .hero-full.hero-photo { min-height: 42vh; } }
